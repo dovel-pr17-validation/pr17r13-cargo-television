@@ -36,7 +36,7 @@ ratatui = { version = "0.30", features = ["serde", "macros"] }
 better-panic = "0.3"
 signal-hook = "0.4"
 human-panic = "2.0"
-parking_lot = "0.12"
+parking_lot = "0.13"
 toml = "0.9"
 lazy-regex = { version = "3.4", features = ["lite"], default-features = false }
 ansi-to-tui = "8.0"
