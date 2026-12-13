@@ -2641,9 +2641,9 @@ checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
 
 [[package]]
 name = "string_pipeline"
-version = "0.13.4"
+version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2429b7be5150e5df1bb5f6279c0ee50bdc0db417cfe09ddc343f1a32c98eaf07"
+checksum = "2c1b0c508db75479f65494155a0da7c3f9462a0b75c23d3163d4cb80990f4676"
 dependencies = [
  "clap",
  "clap_mangen",
